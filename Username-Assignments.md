@@ -3,3 +3,5 @@
 * bigdataanalytics (Sean, for 11676 Big Data Analytics course use)
 * cyplx (Chenlie, for Cyplx project)
 * sbs (Sean, for Screen Based Simulation)
+* deepbic (Wei Jiang, for deep learning project)
+* textmining (Sean, for text mining course work)
