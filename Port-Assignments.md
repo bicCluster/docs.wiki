@@ -2,3 +2,4 @@
 * 7000: Ambari (Sean)
 * 7124: HoneyCell WebService (Xiaoming)
 * 8080: Gitlab (Weixiang)
+* 18080: Screen Based Simulator (Sean)
