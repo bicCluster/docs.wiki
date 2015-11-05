@@ -5,4 +5,4 @@
 * sbs (Sean, for Screen Based Simulation, sudo)
 * deepbic (Wei Jiang, for deep learning project, sudo)
 * textmining (Kang Huang, for Boeing Text Mining project, Sean, for text mining course work)
-* bhp (Boeing Hand Writing OCR Project, Vivian Robison <vrobison@andrew.cmu.edu>, Daniel Clothiaux <dclothia@andrew.cmu.edu>)
+* bhp (Boeing Hand Writing OCR Project, Vivian Robison <vrobison@andrew.cmu.edu>, Daniel Clothiaux <dclothia@andrew.cmu.edu>, sudo)
