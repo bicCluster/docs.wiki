@@ -1,6 +1,7 @@
 * 3000: Cyplx (Chenglie)
 * 7000: Ambari (Sean)
-* 7124: HoneyCell WebService (Xiaoming)
+* 7124: HoneyCell WebService (Xiaomin)
+* 8000: Hue (Big Data)
 * 8080: Gitlab (Weixiang)
 * 18080: Spark History Server (Spark)
 * 23333: Screen Based Simulator (Sean)
