@@ -15,3 +15,5 @@ sudo ambari-server restart
 ```
 sudo ambari-agent restart
 ```
+
+4. Restart other service on ambari, hdfs, map reduce, yarn.
