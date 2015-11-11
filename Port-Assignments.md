@@ -2,6 +2,7 @@
 * 7000: Ambari (Sean)
 * 7124: HoneyCell WebService (Xiaomin)
 * 8000: Hue (Big Data)
+* 8025: Yarn Node Manager (Yarn)
 * 8080: Gitlab (Weixiang)
 * 18080: Spark History Server (Spark)
 * 23333: Screen Based Simulator (Sean)
