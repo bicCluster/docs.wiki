@@ -1,4 +1,6 @@
+* 2181: HBase
 * 3000: Cyplx (Chenglie)
+* 3888: ZooKeeper
 * 6188  Yarn Metrics (Yarn)
 * 7000: Ambari Web UI (Sean)
 * 7124: HoneyCell WebService (Xiaomin)
@@ -10,6 +12,7 @@
 * 8440: Ambari Agent and Server (Ambari)
 * 8441: Ambari Agent and Server (Ambari)
 * 9042: Cassandra (Cassandra)
+* 16000: HBase WebUI
 * 18080: Spark History Server (Spark)
 * 23333: Screen Based Simulator (Sean)
 * 50070: NameNode WebUI (HDFS)
