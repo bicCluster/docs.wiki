@@ -12,6 +12,7 @@
 * 8440: Ambari Agent and Server (Ambari)
 * 8441: Ambari Agent and Server (Ambari)
 * 9042: Cassandra (Cassandra)
+* 9090: HBase
 * 16000: HBase WebUI
 * 18080: Spark History Server (Spark)
 * 23333: Screen Based Simulator (Sean)
