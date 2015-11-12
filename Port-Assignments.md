@@ -19,3 +19,4 @@
 * 23333: Screen Based Simulator (Sean)
 * 50070: NameNode WebUI (HDFS)
 * 50470: Https NameNode WebUI (HDFS)
+* 50111: Hive Interface
