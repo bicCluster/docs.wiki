@@ -4,13 +4,13 @@
 * 6188  Yarn Metrics (Yarn)
 * 7000: Ambari Web UI (Sean)
 * 7124: HoneyCell WebService (Xiaomin)
-* 8000: Hue (Big Data)
 * 8020: HDFS (Big Data)
 * 8025: Yarn Node Manager (Yarn)
 * 8080: Gitlab (Weixiang)
 * 8088: Yarn Resource Manager WebUI (Yarn)
 * 8440: Ambari Agent and Server (Ambari)
 * 8441: Ambari Agent and Server (Ambari)
+* 8888: Hue (Big Data)
 * 9042: Cassandra (Cassandra)
 * 9090: HBase
 * 11000: Oozie Http Interface
