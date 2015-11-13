@@ -16,6 +16,7 @@
 * 10000: Hive
 * 11000: Oozie Http Interface
 * 16000: HBase WebUI
+* 16010: SelectChannelConnector HBase
 * 18080: Spark History Server (Spark)
 * 23333: Screen Based Simulator (Sean)
 * 50070: NameNode WebUI (HDFS)
