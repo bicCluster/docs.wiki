@@ -13,10 +13,10 @@
 * 8888: Hue (Big Data)
 * 9042: Cassandra (Cassandra)
 * 9090: HBase
+* 10000: Hive
 * 11000: Oozie Http Interface
 * 16000: HBase WebUI
 * 18080: Spark History Server (Spark)
 * 23333: Screen Based Simulator (Sean)
 * 50070: NameNode WebUI (HDFS)
 * 50470: Https NameNode WebUI (HDFS)
-* 50111: Hive Interface
