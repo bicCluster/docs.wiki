@@ -19,4 +19,5 @@
 * 18080: Spark History Server (Spark)
 * 23333: Screen Based Simulator (Sean)
 * 50070: NameNode WebUI (HDFS)
+* 50111: Hive Interface
 * 50470: Https NameNode WebUI (HDFS)
