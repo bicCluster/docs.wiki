@@ -7,3 +7,4 @@
 * textmining (Kang Huang, for Boeing Text Mining project, Sean, for text mining course work)
 * bhp (Boeing Hand Writing OCR Project, Vivian Robison <vrobison@andrew.cmu.edu>, Daniel Clothiaux <dclothia@andrew.cmu.edu>, sudo)
 * ams (Ambari Metric Service)
+* honeycomb (HoneyComb Team)
