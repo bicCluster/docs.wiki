@@ -19,6 +19,8 @@
 * 16010: SelectChannelConnector HBase
 * 18080: Spark History Server (Spark)
 * 23333: Screen Based Simulator (Sean)
+* 32768: HoneyComb (Zhoucheng Li)
+* 32769: HoneyComb Backup (Zhoucheng Li)
 * 50070: NameNode WebUI (HDFS)
 * 50111: Hive Interface
 * 50470: Https NameNode WebUI (HDFS)
