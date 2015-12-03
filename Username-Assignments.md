@@ -9,3 +9,5 @@
 * ams (Ambari Metric Service)
 * honeycomb (HoneyComb Team)
 * honeycell (HoneyCell Team)
+* amaliujia (Rui Wang)
+* xzhan (Xiaoran Zhan)
