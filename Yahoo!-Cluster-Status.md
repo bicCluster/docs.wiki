@@ -9,7 +9,7 @@
 |FAILURE |legend08.pc.cc.cmu.edu|                  |
 |FAILURE |legend09.pc.cc.cmu.edu|                  |
 |SUCCESS |legend10.pc.cc.cmu.edu| hortonworks      |
-|SUCCESS |legend11.pc.cc.cmu.edu|                  |
+|SUCCESS |legend11.pc.cc.cmu.edu| hortonworks      |
 |FAILURE |legend12.pc.cc.cmu.edu|                  |
 |SUCCESS |legend13.pc.cc.cmu.edu| hortonworks      |
 |SUCCESS |legend14.pc.cc.cmu.edu| hortonworks      |
