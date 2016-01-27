@@ -25,7 +25,7 @@
 |FAILURE |legend24.pc.cc.cmu.edu|                  |
 |SUCCESS |legend25.pc.cc.cmu.edu| hortonworks      |
 |FAILURE |legend26.pc.cc.cmu.edu|                  |
-|SUCCESS |legend27.pc.cc.cmu.edu|                  |
+|SUCCESS |legend27.pc.cc.cmu.edu| honeycomb        |
 |SUCCESS |legend28.pc.cc.cmu.edu| hortonworks      |
 |SUCCESS |legend29.pc.cc.cmu.edu| hortonworks      |
 |FAILURE |legend30.pc.cc.cmu.edu|                  |
