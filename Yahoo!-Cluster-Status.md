@@ -2,7 +2,7 @@
 |--------|----------------------|------------------|
 |SUCCESS |legend02.pc.cc.cmu.edu| hortonworks      |
 |FAILURE |legend03.pc.cc.cmu.edu|                  |
-|FAILURE |legend04.pc.cc.cmu.edu|                  |
+|FAILURE |legend04.pc.cc.cmu.edu| Rui Wang Fixing  |
 |SUCCESS |legend05.pc.cc.cmu.edu| hortonworks      |
 |FAILURE |legend06.pc.cc.cmu.edu|                  |
 |SUCCESS |legend07.pc.cc.cmu.edu| hortonworks      |
