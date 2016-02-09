@@ -39,4 +39,4 @@
 |SUCCESS |legend38.pc.cc.cmu.edu|                  |
 |FAILURE |legend39.pc.cc.cmu.edu|                  |
 |FAILURE |legend40.pc.cc.cmu.edu|                  |
-|SUCCESS |legend41.pc.cc.cmu.edu|                  |
+|SUCCESS |legend41.pc.cc.cmu.edu| In 1st slot.     |
