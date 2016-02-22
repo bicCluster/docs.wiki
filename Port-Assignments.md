@@ -1,5 +1,6 @@
 * 2181: HBase
 * 3000: Cyplx (Chenglie)
+* 3306: MySql (Zhoucheng)
 * 3888: ZooKeeper
 * 6188  Yarn Metrics (Yarn)
 * 7000: Ambari Web UI (Sean)
