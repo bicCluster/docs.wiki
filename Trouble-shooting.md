@@ -3,3 +3,18 @@ See the file size under different folder
 ```
 sudo du -h --max-depth 1
 ```
+
+SMTP configuration for Gitlab (/etc/gitlab/gitlab.rb)
+
+```
+gitlab_rails['smtp_enable'] = true
+gitlab_rails['smtp_address'] = "smtp.gmail.com"
+gitlab_rails['smtp_port'] = 587
+gitlab_rails['smtp_user_name'] = "my.email@gmail.com"
+gitlab_rails['smtp_password'] = "my-gmail-password"
+gitlab_rails['smtp_domain'] = "smtp.gmail.com"
+gitlab_rails['smtp_authentication'] = "login"
+gitlab_rails['smtp_enable_starttls_auto'] = true
+gitlab_rails['smtp_tls'] = false
+gitlab_rails['smtp_openssl_verify_mode'] = 'peer' # Can be: 'none', 'peer', 'client_once', 'ail_if_no_peer_cert', see http://api.rubyonrails.org/classes/ActionMailer/Base.html
+```
