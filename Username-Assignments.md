@@ -8,6 +8,7 @@
 * bhp (Boeing Hand Writing OCR Project, Vivian Robison <vrobison@andrew.cmu.edu>, Daniel Clothiaux <dclothia@andrew.cmu.edu>, sudo)
 * ams (Ambari Metric Service)
 * honeycomb (HoneyComb Team)
-* honeycell (HoneyCell Team)
+* honeywell (HoneyCell Team)
+* relationminer (Relation Miner Team, Xi Chen <xc2@andrew.cmu.edu>)
 * amaliujia (Rui Wang)
 * xzhan (Xiaoran Zhan)
