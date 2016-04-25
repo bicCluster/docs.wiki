@@ -18,3 +18,9 @@ gitlab_rails['smtp_enable_starttls_auto'] = true
 gitlab_rails['smtp_tls'] = false
 gitlab_rails['smtp_openssl_verify_mode'] = 'peer' # Can be: 'none', 'peer', 'client_once', 'ail_if_no_peer_cert', see http://api.rubyonrails.org/classes/ActionMailer/Base.html
 ```
+
+
+Gitlab Commands:
+1. Gitlab backup
+2. Gitlab restore
+3. Gitlab tail
